@@ -1,6 +1,8 @@
+
+
 <div align="center">
     <h1>AES Encoder & Decoder</h1>
-    <p>Impemented in MATLAB</p>
+    <p>Implemented in MATLAB</p>
 </div>
 
 ## Prerequisites
